@@ -37,3 +37,68 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a home page.
       * So that I can easily log out to keep my information secure.
+
+## Restaurants
+
+### Create Restaurants
+
+* As a logged in user, I want to be able to create my own Restaurant.
+  * When I'm on the `/restaurants/new` page:
+    * I can enter in information for my restaurant, and hit a create button to submit
+      * So I can start selling food!
+
+### View Restaurants
+
+* As a logged in or logged out user, I want to view offerings of restaurants
+  * When I'm on the `/restaurants` page:
+    * I can see a selection of all available restaurants
+      * So I can browse potential places to eat from
+
+* As a logged in user, I want to view the offerings of a specific restaurant
+  * When I'm on the `/restaurants/:id` page:
+    * I can view the description and all the items of a restaurant
+      * So I can see more detailed information about a restaurant
+
+### Updating Restaurants
+
+* As a logged in user, I want to be able to edit my restaurant
+  * When I'm on the `/restaurant/:id` page for any restaurant I own:
+    * I can click on the "update" button to change the pictures, description, and name of my restaurant
+      * So that I can keep everything about my business up to date
+
+### Deleting Restaurants
+
+* As a logged in user, I want to be able to edit my restaurant
+  * When I'm on the `/restaurant/:id` page for any restaurant I own:
+    * I can click on the "delete" button to remove my restaurant from ByteBites
+      * So I can stop hosting my restaurant publicly
+
+## Items
+
+### Creating Items
+
+* As a logged in user, I want to be able to add items to a restaurant I own
+  * When I'm on the `/restaurant/:id` page for any restaurant I own:
+    * I can click the "Add Item" button, and fill out relevant information.
+      * So I can add a new Item to my restaurants offerings
+
+### Viewing Items
+
+* As a logged in or logged out user, I want to be able to view Items from a restaurant
+  * When I'm on the `/restaurant/:id` page
+    * I can see a neatly displayed list of all Items offered by the restaurant
+      * So I can choose what I want to order from the restaurant
+
+### Updating Items
+
+* As a logged in user, I want to be able to update the items of a restaurant I own
+  * When I'm on the `/restaurant/:id` page for any restaurant I own:
+    * I can click the "Update Item" button next to any item, and fill out relevant information.
+      * So I can change the information about the item I am offering
+
+### Deleting Items
+
+* As a logged in user, I want to be able to delete items from a restaurant I own
+  * When I'm on the `/restaurant/:id` page for any restaurant I own:
+    * I can click the "Delete Item" button next to any item
+      * So I can change remove an item I am no longer offering
